@@ -1,0 +1,8 @@
+Git Notes
+echo "# GitHW111625" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/cjjamieson1983/GitHW111625.git
+git push -u origin main
